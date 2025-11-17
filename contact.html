@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+			
+        }
+		#menu { background-color: darkgoldenrod; padding: 12px;  text-align: center;}
+		#menu a { color: white; margin: 15px; text-decoration: none; font-weight: bold; }
+        #header {
+            text-align: center;
+            color: darkblue;
+        }
+
+        #fs {
+            width: 300px;
+            margin: auto;
+            background-color: lightblue;
+            padding: 15px;
+            border-radius: 10px;
+        }
+
+        #fs input, #fs textarea {
+            width: 100%;
+        }
+
+        #bb {
+            text-align: center;
+        }
+    </style>
+
+</head>
+<body>
+<div id="menu" >
+    <a href="index.html">Home</a>
+    <a href="places.html">Places</a>
+    <a href="contact.html">Contact</a>
+</div>
+
+<div id="header">
+    <h1>Contact Us</h1>
+    <hr>
+</div>
+
+<div id="fs">
+    <form>
+
+        <div id="nb">
+            <label for="name">Your Name:</label><br>
+            <input type="text" id="name" placeholder="Enter your name" required>
+            <br><br>
+        </div>
+
+        <div id="eb">
+            <label for="email">Your Email:</label><br>
+            <input type="email" id="email" placeholder="Enter your email" required>
+            <br><br>
+        </div>
+
+        <div id="mb">
+            <label for="message">Your Message:</label><br>
+            <textarea id="message" rows="5" placeholder="Type your message"></textarea>
+            <br><br>
+        </div>
+
+        <div id="bb">
+            <input type="submit" value="Send Message" onclick="alert('Message sent successfully')">
+        </div>
+
+    </form>
+</div>
+
+</body>
+</html>
